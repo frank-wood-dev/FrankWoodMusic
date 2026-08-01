@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-label="SoundCloud">
+  <!-- bars -->
+  <rect x="1.7" y="12.0" width="1.2" height="6.0" rx="0.6" fill="#5f574d"/>
+  <rect x="3.5" y="11.0" width="1.2" height="7.0" rx="0.6" fill="#5f574d"/>
+  <rect x="5.3" y="10.0" width="1.2" height="8.0" rx="0.6" fill="#5f574d"/>
+  <rect x="7.1" y="9.2" width="1.2" height="8.8" rx="0.6" fill="#5f574d"/>
+  <rect x="8.9" y="10.6" width="1.2" height="7.4" rx="0.6" fill="#5f574d"/>
+
+  <!-- cloud -->
+  <path fill="#5f574d" d="M19.3 18H10.2c-1.8 0-3.3-1.5-3.3-3.3 0-1.4.9-2.6 2.2-3.1.7-2.1 2.7-3.6 5-3.6 2.7 0 4.9 2 5.2 4.6 1.6.3 2.8 1.7 2.8 3.4 0 1.8-1.5 3.6-3.8 3.6z"/>
+</svg>

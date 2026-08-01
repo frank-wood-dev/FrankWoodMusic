@@ -1,0 +1,6 @@
+RewriteEngine On
+
+# Force HTTPS + www, but keep relative paths safe
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} !^www\. [NC]
+RewriteRule ^(.*)$ https://www.frankwoodmusic.com/$1 [L,R=301]
