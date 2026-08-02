@@ -2,11 +2,10 @@
 // stats.php — simple dashboard for daily_hits
 // URL example: https://www.frankwoodmusic.com/stats.php?key=YOUR_KEY&site=frankwoodmusic.com
 
+require_once __DIR__ . '/config.local.php';
+
 // ---------- CONFIG ----------
 $DB_HOST = "localhost";
-$DB_NAME = "kellyau0_websitestats";
-$DB_USER = "kellyau0_websitestats";   // <-- your DB user (from Bluehost Users tab)
-$DB_PASS = "USSGuamlph9#";
 
 // Protect this page with a secret key (bookmark the URL with the key)
 $ADMIN_KEY = "getthestats";

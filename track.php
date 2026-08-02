@@ -1,12 +1,13 @@
 <?php
 // track.php
 
-$servername = "localhost";
-$dbname     = "kellyau0_websitestats";
+require_once __DIR__ . '/config.local.php';
 
-// DB user you created in Bluehost (Users tab)
-$username   = "kellyau0_websitestats";
-$password   = "USSGuamlph9#";
+$servername = "localhost";
+
+$dbname = $DB_NAME;
+$username = $DB_USER;
+$password = $DB_PASS;
 
 $allowed = [
   "home"      => "home_hits",
