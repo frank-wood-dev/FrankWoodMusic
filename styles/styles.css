@@ -59,6 +59,31 @@ main {
   margin: 0 auto;
 }
 
+.recent-music-intro {
+    width: 100%;
+    text-align: center;
+    font-size: 1rem;
+    color: #666;
+    margin: 0 0 2rem;
+}
+
+.recent-music-updated {
+    width: 100%;
+    text-align: center;
+    font-size: 0.8rem;
+    color: #aaa;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    margin-top: 1rem;
+}
+
+.recent-music-content {
+    width: max-content;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+
 /* ---------- Top bar ---------- */
 
 .top-bar {
@@ -414,10 +439,11 @@ main {
 }
 
 .reel-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 1.75rem;
-  margin-top: 1.1rem;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(230px, 300px));
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 1.1rem;
 }
 
 /* (kept as-is; you already have the scoped #sync-reels rule above) */
